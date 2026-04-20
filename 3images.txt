@@ -1,0 +1,5 @@
+<img src="images/profile.jpg" alt="Profile">
+ <img src="images/hobby1.jpg" alt="Workspace">
+  <img src="images/hobby2.jpg" alt="Editing setup">]
+   <img src="images/coding.jpg" alt="Coding">
+  
